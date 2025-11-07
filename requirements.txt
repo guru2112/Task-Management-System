@@ -1,0 +1,36 @@
+
+
+# Manual Installation Requirements for Task Management System
+# List of technologies/packages you need to install manually (not included by default in Next.js)
+
+bcryptjs
+cookie
+dotenv
+google-auth-library
+jsonwebtoken
+mongoose
+multer
+nodemailer
+pino
+rate-limiter-flexible
+zod
+
+# Dev tools (install globally or as devDependencies if needed):
+@tailwindcss/postcss
+@types/bcryptjs
+@types/jest
+@types/jsonwebtoken
+@types/node
+@types/nodemailer
+@types/supertest
+autoprefixer
+eslint
+jest
+postcss
+prettier
+supertest
+tailwindcss
+ts-jest
+typescript
+
+
